@@ -1,0 +1,648 @@
+BUG HUNTING BOOK CHECKLIST
+Topics: bug bounty, web, API, Android, iOS. Two books at a time, no agents.
+[x] done   [~] reading now   [ ] waiting   [-] skipped
+
+DONE (610)
+[x] Bug Bounty Bootcamp
+[x] Bug Bounty Playbook 1
+[x] Bug Bounty Playbook 2
+[x] A Bug Bounty Hunting Journey
+[x] A Bug Hunter's Diary
+[x] Bug Bounty Decoded
+[x] Bug Bounty Field Manual
+[x] Bug Bounty Tips & Tricks
+[x] The Android Malware Handbook (analysis methods only)
+[x] Spacecraft Hacker's Handbook (chapters 3, 7, 10)
+[x] zseano's methodology
+[x] 24-DEADLY-SINS-OF-SOFTWARE-SECURITY-2010.pdf (433p)
+[x] 2FA Bypass.pdf (6p)
+[x] A Complete Guide to Burp Suite.pdf (175p)
+[x] a-practical-workflow-for-fuzzing-and-scanning-in-bug-bounty.pdf (12p)
+[x] Advanced Web Hacking.pdf (336p)
+[x] Advanced_API_Security_OAuth_2_0_And_Beyond_Prabath_Siriwardena.pdf (455p)
+[x] Advanced_XSS_by_Nicolas_Golubovic_1704460650.pdf (45p)
+[x] AI-Native LLM Security.pdf (416p)
+[x] AIBugHunter.pdf (34p)
+[x] Android Application Penetration Testing-sample.pdf (30p)
+[x] Android Application Penetration Testing.pdf (440p)
+[x] Android Hacker s Handbook.pdf (577p)
+[x] Android Security Internals.pdf (434p)
+[x] Android Security- Attacks and Defenses.pdf (272p)
+[x] android-apps-security-mitigate-attacks-2nd.pdf (300p)
+[x] android_securecoding_en.pdf (609p)
+[x] Android_Software_Internals_Quick_Reference_A_Field_Manual_and_Security.pdf (170p)
+[x] API Bug Bounty.pdf (49p)
+[x] API Security.pdf (2p)
+[x] api-security-in-action.pdf (577p)
+[x] api-security-white-hat-hackers.pdf (418p)
+[x] API_Security_Best_Practices.pdf (32p)
+[x] API_Security_Pentesting.pdf (16p)
+[x] APIs Fuzzing for Bug Bounty.pdf (7p)
+[x] Attacking PHP Applications.pdf (35p)
+[x] Awesome Sqlmap Tampers-1.pdf (22p)
+[x] Become a Bounty Hunter.pdf (157p)
+[x] brute-xss-cheat-sheet-pdf-free.pdf (40p)
+[x] Bug Bounty Automation With Python The secrets of bug hunting.pdf (79p)
+[x] Bug Bounty Hunter Notes.pdf (11p)
+[x] Bug Bounty Hunting for Web Security.pdf (232p)
+[x] BUG BOUNTY, HOW TO START - codelivly.pdf (25p)
+[x] Bug Hunters Methodology Live Day Two App Analysis Master .pdf (102p)
+[x] bug-bounty-bootcamp-53-httpx-the-recon-tool.pdf (10p)
+[x] bug-bounty-hunting-essentials.pdf (261p)
+[x] bug-bounty-scratch-vulnerabilities-cybersecurity.pdf (238p)
+[x] Bug_Bounty_How_to_Start_1642818748.pdf (27p)
+[x] Bug_Bounty_Roadmap.pdf (2p)
+[x] BugBunty_Hunting_Guide_to_find_Vulnerabilities_by_Mahmoud_Mohamed.pdf (130p)
+[x] Burp_Cookbook.pdf (542p)
+[x] BurpSuite_Complete_Guide_TheCyberBite (2).pdf (31p)
+[x] Bypass Any OTP Hackers.pdf (44p)
+[x] CEHv13 - Module 02 - Footprinting and Reconnaissance .pdf (158p)
+[x] CEHv13 - Module 13 - Hacking Web Servers .pdf (130p)
+[x] CEHv13 - Module 14 - Hacking Web Applications .pdf (368p)
+[x] CEHv13 - Module 15 - SQL Injection .pdf (154p)
+[x] Complete SQLMap Database Penetration Testing Guide.pdf (25p)
+[x] Complete_Bug_Bounty_Guide.pdf (3p)
+[x] CORS Misconfiguration.pdf (14p)
+[x] Cross-Site Scripting Attacks.pdf (171p)
+[x] CSRF Notes.pdf (7p)
+[x] Curl Like a Hacker_1.pdf (18p)
+[x] Dirty_Stream_Attack_Android.pdf (51p)
+[x] eLearnSecurity eWPT Notes.pdf (370p)
+[x] eLearnSecurity eWPTX Notes Basic by Joas.pdf (311p)
+[x] End to End API Security .pdf (32p)
+[x] exploit_reversing_10_ios.pdf (205p)
+[x] Exploiting Software - How to Break Code.pdf (597p)
+[x] Farhi_D_Black_Hat_GraphQL_Attacking_Next_Generation_APIs_2023.pdf (414p)
+[x] Ffuf.pdf (44p)
+[x] FFUF_Tool_Presentation.pdf (8p)
+[x] File Upload Cheatsheet.pdf (5p)
+[x] File-Upload.pdf (57p)
+[x] Firefox_Pentest_Addons.pdf (1p)
+[x] Frida HandBook.pdf (220p)
+[x] From_Day_Zero_to_Zero Day.pdf (347p)
+[x] From_Prompt_Injection_to_Web_Exploitation.pdf (28p)
+[x] fuzzing-software-security-testing-assurance-2nd.pdf (345p)
+[x] Fuzzing_Exploit_Development_101_1645459504.pdf (83p)
+[x] GitHub Dorking.pdf (42p)
+[x] GoogleHackingForPenetrationTesters-ThirdEdition.pdf (237p)
+[x] grokking-web-application-security.pdf (336p)
+[x] Guidelines_on_Mobile_Application_Security_Android_Edition_1642295443.pdf (38p)
+[x] Guidelines_on_Mobile_Application_Security_iOS_Edition_2_0_1642267600.pdf (32p)
+[x] Hacking and Securing iOS.pdf (356p)
+[x] Hacking APIs Breaking Web Application.pdf (363p)
+[x] HACKING WEB TECHNOLOGIES.pdf (300p)
+[x] Hacking-Android-Srinivasa-Rao-Kotipalli.pdf (376p)
+[x] Hands_On_Bug_Hunting_for_Penetration_Testers_A_practical_guide_to.pdf (240p)
+[x] How to Hack Any WAF with Just One cURL Command _3.pdf (5p)
+[x] HOW TO MASTER FFUF FOR BUG BOUNTIES AND PEN TESTING.pdf (29p)
+[x] how_a_loose_regex_in_a_file_upload_component_led_to_a_12_000_remote.pdf (6p)
+[x] HTTP Desync Attack.pdf (18p)
+[x] HTTP-Request-Smuggling.pdf (43p)
+[x] IDOR.pdf (3p)
+[x] IDOR_&_HTTP_Security_Headers.pdf (7p)
+[x] IDORacle.pdf (16p)
+[x] ios_ApplicationSecurity.pdf (297p)
+[x] javascript.for.hackers..pdf (79p)
+[x] jwt.handbook.pdf (120p)
+[x] JWT_Security_–_Complete_Enterprise_Implementation_for_Modern_Apps.pdf (60p)
+[x] Learning Pentesting for Android Devices.pdf (154p)
+[x] Learning Python Web Penetration Testing.pdf (171p)
+[x] Learning-iOS-Forensics-Mattia-Epifani.pdf (220p)
+[x] LLM_Based_Intelligent_Agents_for_Cybersecurity_A_Tutorial_and_Survey.pdf (34p)
+[x] LLM_Cybersecurity.pdf (249p)
+[x] LLM_Sec_Playbook.pdf (380p)
+[x] Malcolm_McDonald_Web_Security_for_Developers_Real_Threats,_Practical.pdf (216p)
+[x] Mastering Bug Bounty.pdf (241p)
+[x] Mastering cURL for Hacking_2.pdf (6p)
+[x] Mastering cURL for Hacking_4.pdf (6p)
+[x] Mastering cURL_ The Penetration Tester’s Secret_5.pdf (11p)
+[x] Mastering Modern Web Penetration Testing.pdf (298p)
+[x] Mobile Pentest Like a Pro.pdf (39p)
+[x] Mobile_Pentesting_with_Frida.pdf (103p)
+[x] Modern-WAF-bypass-methods.pdf (44p)
+[x] Nardone M. - Secure RESTful APIs - 2025.pdf (133p)
+[x] OAuth 2 in Action by Justin Richer, Antonio Sanso .pdf (362p)
+[x] oauth.pdf (10p)
+[x] openapi_sec.pdf (100p)
+[x] OSWA_Offensive_Security_Web_Attacks_–_Study_Overview_PT_1.pdf (399p)
+[x] OWASP Mobile Security Testing Guide 1.1.1.pdf (479p)
+[x] OWASP Web Security Testing Guide v4.2-2020.pdf (465p)
+[x] owasp.juice.shop.pdf (388p)
+[x] OWASP_API_Security_Top_10_Cheatsheet_pdf_1636948037.pdf (3p)
+[x] OWASP_GenAI_LLM_Top-10_2026.pdf (122p)
+[x] OwaspJuiceShop.pdf (182p)
+[x] Packt Publishing - Burp Suite Cookbook.pdf (808p)
+[x] Packt Publishing - Practical Web Penetration Testing.pdf (429p)
+[x] Packt.Mobile.App.Reverse.Engineering.pdf (166p)
+[x] Packt.Pentesting.APIs.pdf (290p)
+[x] Penetration Testing of Web Applications Bug Bounty Program.pdf (57p)
+[x] Peter Yaworski - Web Hacking 101.pdf (255p)
+[x] Practical Mobile App Attacks by Example.pdf (277p)
+[x] pro_asp.net_web_api_security.pdf (403p)
+[x] RCE VULNERABILITY CHECKLIST.pdf (2p)
+[x] Real-World Bug Hunting A Field Guide to Web Hacking.pdf (458p)
+[x] Recon for bug bounty - essential.pdf (2p)
+[x] Recon.pdf (172p)
+[x] recon01.pdf (40p)
+[x] Reconnaissance- Phase1.pdf (6p)
+[x] Reconnaissance_for_Ethical_Hackers_Focus_on_the_starting_point_of.pdf (430p)
+[x] Roothackerlab_Directory_Brute_Forcing_Sessions_With_Links.pdf (1p)
+[x] SAML Vulnerabilities.pdf (3p)
+[x] Sec642.5 - Web Application Firewall and Filter Bypass.pdf (152p)
+[x] Secure_code_review_�👍👍👍_1644492339.pdf (220p)
+[x] Shodan Pentesting Guide.pdf (80p)
+[x] Source Code Audit Scenarios.pdf (29p)
+[x] Splunk rce.pdf (15p)
+[x] SQL Injection Guide.pdf (45p)
+[x] SQL Injection Strategies.pdf (313p)
+[x] Subdomain Enumeration Tools UHD.pdf (1p)
+[x] Subdomain Enumeration Tools.pdf (1p)
+[x] t0xodile&mastersplinter_CRLF_Powered_Desync_Attacks_Beheading_HTTP.pdf (111p)
+[x] Testing and Securing Android Studio Applications.pdf (162p)
+[x] Testing and securing web applications.pdf (224p)
+[x] The Browser Hacker's Handbook.pdf (650p)
+[x] The Complete Bug Bounty Hunting Guide.pdf (34p)
+[x] The Hacker Playbook 2.pdf (398p)
+[x] The Hacker Playbook Practical Guide To Penetration Testing.pdf (214p)
+[x] The Mac Hacker's Handbook.pdf (387p)
+[x] The Tangled Web A Guide to Securing Web Applications.pdf (324p)
+[x] The Web Application Hacker's Handbook 2 Second Edition.pdf (914p)
+[x] the-best-claude-code-setup-for-bug-bounty-hunting.pdf (28p)
+[x] The_Hacker_Playbook_3_Practical_Guide_To_Penetration_Testing_by.pdf (264p)
+[x] The_Hackers_Codex_Modern_Web_Application_Attacks.pdf (176p)
+[x] Top RCE reports from HackerOne.pdf (12p)
+[x] Top_50_Bug_Bounty_Hunting_Tricks_Codelivly.pdf (40p)
+[x] vulnerabilityresearchershandbook.pdf (260p)
+[x] Web Application Obfuscation.pdf (290p)
+[x] Web Application Security 2020.pdf (234p)
+[x] Web Application Security Exploitation.pdf (331p)
+[x] web application security mind map.pdf (1p)
+[x] Web Application Testing.pdf (179p)
+[x] Web Application Vulnerabilities - Detect, Exploit, Prevent.pdf (476p)
+[x] Web Penetration Testing 2025.pdf (367p)
+[x] Web PenTesting Checklist by Joas.pdf (1p)
+[x] web_application_advanced_hacking.pdf (118p)
+[x] Web_Hacking_Arsenal_A_Practical_Guide_to_Modern_Web_Pentesting.pdf (578p)
+[x] WebApp_Sec.pdf (444p)
+[x] WFuzz_Tool_Presentation.pdf (2p)
+[x] Wordlists for Pentester.pdf (25p)
+[x] XSS Attacks Cross Site Scripting Exploits and Defense.pdf (482p)
+[x] xss-cheat-sheet.pdf (32p)
+[x] xss.pdf (28p)
+[x] XSS_cheat_sheet_2025.pdf (67p)
+[x] 🚀Web_Application_Penetration_Testing_Terminology!_🔍.pdf (4p)
+[x] Bug Bounty from Scratch.pdf
+[x] DNS_hijacking_using_cloud_providers_–_no_verification_needed_Frans.pdf (text recognition)
+[x] SBER - MT AI 2.0.pdf (text recognition)
+[x] Программа SOC FORUM 2026.pdf (text recognition)
+[x] Android_glazami_hakera.pdf (text recognition)
+[x] Computer Hacking Forensic Investigator v11 - Lab Manual.pdf (text recognition)
+[x] The XSS Handbook.pdf (text recognition)
+[x] XSS_Zine.pdf (text recognition)
+[x] EC-Council Certified DevSecOps Engineer v1 - Lab Manual.pdf (text recognition)
+[x] All in one Cybersecurity Mindmap.pdf (text recognition)
+[x] Тестирование безопасности API.pdf (text recognition)
+[x] Linux in One Video.pdf (text recognition)
+[x] OffSec Web Assessor Exam Report.pdf (text recognition)
+[x] CRTP_report_2022.pdf (text recognition)
+[x] chatgpt-for-bugbounty-.pdf (text recognition)
+[x] hacking_http_cors.pdf (text recognition)
+[x] SQLiZine.pdf (text recognition)
+[x] Top 10 Web Hacking Techniques 2023.pdf (text recognition)
+[x] 1. Encoding and Filtering hide01.ir.pdf (text recognition)
+[x] 2. Evasion Basics hide01.ir.pdf (text recognition)
+[x] 4. XSS - Filter Evasion and WAF Bypassing hide01.ir.pdf (text recognition)
+[x] 3. Cross-Site Scripting hide01.ir.pdf (text recognition)
+[x] ChatGPT for CyberSecurity #1.pdf (text recognition)
+[x] ChatGPT for CyberSecurity #2 (1).pdf (text recognition)
+[x] ChatGPT for Cybersecurity #3 (1).pdf (text recognition)
+[x] ChatGPT for Cybersecurity #4 (1).pdf (text recognition)
+[x] 5. Cross-Site Request Forgery hide01.ir.pdf (text recognition)
+[x] tcpdump-zine.pdf (text recognition)
+[x] debugging-zine.pdf (text recognition)
+[x] wizard-zine.pdf (text recognition)
+[x] http-zine.pdf (text recognition)
+[x] API Security Notes.pdf (text recognition)
+[x] networking-zine.pdf (text recognition)
+[x] bounty_tips_100+.pdf (text recognition)
+[x] Hijacking_IAM_Priv.pdf (text recognition)
+[x] AWS Interview Questions.pdf (text recognition)
+[x] API Checklist .pdf (text recognition)
+[x] OSCP Challenge Lab 1 - Medtech Complete Walkthrough.pdf (text recognition)
+[x] Bug Bounty Handwritten Notes.pdf (text recognition)
+[x] Pentesting Guide.pdf (text recognition)
+[x] Cybersecurity Roadmap 2026.pdf (text recognition)
+[x] Mother_of_All_AI_Supply_Chains.pdf (text recognition)
+[x] Qualcom_Sahara.pdf (text recognition)
+[x] Subdomain_hunting_NETFLIX_AND_ENUMERATION_1704752989.pdf (text recognition)
+[x] Linux Complete Manual.pdf (text recognition)
+[x] Cybersecurity_Career_Roadmap_2024_1704486910.pdf (text recognition)
+[x] Microservice_APIs.pdf
+[x] Mastering_Secure_Coding.pdf
+[x] XSS Attacks - Exploits and Defense.pdf
+[x] Hacking APIs - Early Access.pdf
+[x] OWASP_Cheatsheets_Book.pdf
+[x] Bug_Bounty_Bootcamp_The_Guide_to_Finding_and_Reporting_Web_Vulnerabilities.pdf
+[x] wstg-v4.1.pdf
+[x] Adv_Python_for_Cybersecurity.pdf
+[x] REST_API_Fuzzing.pdf
+[x] Real_World_Bug_Hunting_A_Field_Guide_to_Web_Hacking_by_Peter_Yaworski.pdf
+[x] CompTIA_Security_SY0-701_Tests.pdf
+[x] iOS_Application_Security_The_Definitive_Guide_for_Hackers_and_Developers.pdf
+[x] 1400+ HackerOne Reports.pdf
+[x] OWASP_Code_Review_Guide_v2.pdf
+[x] Comparing_WeChat_Telegram_Sec_Architectures.pdf
+[x] Azure_Pentest_Tools_and_Tech.pdf
+[x] API Pentest Example.pdf
+[x] ZeroTrust_Sec_Architecture_for_Cloud_Apps.pdf
+[x] 2000+ Top XSS reports from HackerOne.pdf
+[x] Top 50 Cyber security threats.pdf
+[x] Тарасов_Михаил_Заработок_для_хакера_2026.pdf
+[x] How to perform a Vulnerability Assessment_ Step by step.pdf
+[x] SEC560 - Book 5 (2022).pdf
+[x] OSCP Cheat Sheet.pdf
+[x] OpenAnt.pdf
+[x] Pwning The Internet With shodan.pdf
+[x] WSTG (Web Application Security Testing) OWASP - Mind Map .pdf
+[x] NIST_IR_8587.pdf
+[x] Behaviorals Mindset.pdf
+[x] Mal_URL_Bench.pdf
+[x] SecCodeBench_v2.pdf
+[x] http-headers.tg@gitbook_s.pdf
+[x] Burp Suite Plugin Development.pdf
+[x] Chatgpt_plugins.pdf
+[x] SQL Injection Cheat Sheet Handbook.pdf
+[x] XSS CheatSheet.pdf
+[x] the-bug-bounty-playbook-ssrf.pdf
+[x] JavaScript_for_hackers.pdf
+[x] ARTEX_Manual.pdf
+[x] oauth-non.tg@gitbook_s.pdf
+[x] Tor_Pentest_Report.pdf
+[x] XML_External_Entity_XXE_attack_1704716540.pdf
+[x] IDOR-Final.pdf
+[x] tg@gitbook_s.nuclei2.pdf
+[x] Frogy's Mindmap.pdf
+[x] JuiceShop_Enterprise_Security_Report.pdf
+[x] Advanced_Threat_Modeling_Guide.pdf
+[x] Top SSRF reports from HackerOne_.pdf
+[x] JS for Hacker-Volume 1.pdf
+[x] the-bug-bounty-playbook-authentication-bypass.pdf
+[x] how_a_simple_graphql_scope_bypass_led_to_an_account_takeover_4_500.pdf
+[x] crackingthelens-whitepaper.pdf
+[x] javascriptforhackers.pdf
+[x] NIST_SP_800-228A.pdf
+[x] WAF Bypass methodologies .pdf
+[x] tg@gitbook_s.sqlmap.pdf
+[x] CAI.pdf
+[x] beyond-idor-the-guide-to-advanced-broken-access-control.pdf
+[x] Damn Vulnerable Bank(OWASP API1-API5).pdf
+[x] i-read-the-top-20-idor-reports-on-hackerone.pdf
+[x] Using_XSS_to_bypass_CSRF_protection.pdf
+[x] 20_modern_web_attack_surfaces_pentesters_need_to_understand_for.pdf
+[x] attacking_bitrix.pdf
+[x] CVE-2024-21893.pdf
+[x] WFA.pdf
+[x] Cloud_Edge_Phishing.pdf
+[x] idor-to-bola-tg@gitbook_s.pdf
+[x] Advance XSS Handbook - codelivly.pdf
+[x] Book_of_tips.pdf
+[x] SQL Injection Vulnerability.pdf
+[x] Bug Bounty Tips.pdf
+[x] with-ai-@gitbook_s.pdf
+[x] Practitioners Guide to Shadow AI Agent Discovery.pdf
+[x] Баг Баунти PlayBook.pdf
+[x] Guide to SSRF.pdf
+[x] JSON Web Token Vulnerabilities.pdf
+[x] how-claude-tg@gitbook_s.pdf
+[x] recon_automation_12_osint_tools_every_hacker_needs_for_lightning.pdf
+[x] tg@gitbook_s.dalfox.pdf
+[x] JWT Attacks.pdf
+[x] Bug Bounty Beginner's.pdf
+[x] IDOR-Group-@gitbook_s.pdf
+[x] ssrf-in-thumbnail-@gitbook_s.pdf
+[x] best-harness-tg@gitbook_s.pdf
+[x] Unauthenticated & Exploitable JIRA Vulnerabilities.pdf
+[x] API Pentesting Mindmap ATTACK.pdf
+[x] bug_bounty_hunting_how_to_start_finding_real_vulnerabilities_and.pdf
+[x] The Top Hacker Methodologies.pdf
+[x] bsides.pdf
+[x] BSides AMD Keynote (1).pdf
+[x] XSS Cheat Sheet.pdf
+[x] ENG_PayPal_Turning_Self_XSS_into_non_Self_Stored_XSS_via_Authorization.pdf
+[x] the-oauth-tg@gitbook_s.pdf
+[x] XSS cheat sheet.pdf
+[x] Frida Guide _ Android Pentesting.pdf
+[x] DOMino.pdf
+[x] tg@gitbook_s.gau1.pdf
+[x] most-hunters-test-the-same-surface-as-everyone-else.pdf
+[x] 998622956-OSWA-Exam.pdf
+[x] Immunefi_Crypto_Losses_in_Q3_2022_Report.pdf
+[x] bypassing_mfa_10_real_techniques_used_in_2026_with_step_by_step.pdf
+[x] github_dorks_for_security_researchers_a_beginner_s_complete_guide.pdf
+[x] Cross-site scripting (XSS) Cheat Sheet.pdf
+[x] JWT Deep Dive_Persian.pdf
+[x] from-zero-tg@gitbook_s.pdf
+[x] Cross-Site Scripting (XSS).pdf
+[x] Server Side Request Forgery.pdf
+[x] Malicious use of OAuth Applications.pdf
+[x] 5-real-bug-bounty-reports-every-beginner-should-study.pdf
+[x] rce-in-2026-tg@gitbook_s.pdf
+[x] JWT Token Pentesting.pdf
+[x] subfinder-looks-simple-your-recon-workflow-probably-isn-t.pdf
+[x] low-hanging-bugs-tg@gitbook_s.pdf
+[x] oauth-@gitbook_s.pdf
+[x] The Complete Guide to CORS (In)Security.pdf
+[x] tg@gitbook_s.hakrawler2.pdf
+[x] blf-tg@gitbook_s.pdf
+[x] claude-pentesting.tg@gitbook_s.pdf
+[x] the pentester's playbook - codelivly.pdf
+[x] ping-me-@gitbook_s.pdf
+[x] 5_6159113824088623756.pdf
+[x] 🚨Jira Vulnerability Checklist🚨.pdf
+[x] the-bug-bounty-playbook-idor.pdf
+[x] TBHMv4 Recon.pdf
+[x] All about JWT Hacking.pdf
+[x] cloudflare_waf_bypass_dom_based_xss_via_unsanitized_iframe_src.pdf
+[x] JavaScript_for_Hackers_RU.pdf
+[x] CSRF_1704535172.pdf
+[x] how_an_oauth_2_0_redirect_uri_bypass_led_to_account_takeover_and.pdf
+[x] Recon like Pro.pdf
+[x] JWT_Hacking.pdf
+[x] api_vulns_and_risks.pdf
+[x] Cross Site Request Forgery [msg 493].pdf
+[x] crlf-injection.tg@gitbook_s.pdf
+[x] the-2021-hacker-report.pdf
+[x] Ab-ead-to-ato-@gitbook_s.pdf
+[x] duplicate-report-trick-@gitbook_s.pdf
+[x] Preparing For SOC Interview.pdf
+[x] Teaching_LLMs_to_XSS.pdf
+[x] Account Takeover Techniques-@gitbook_s.pdf
+[x] BUg_BOunty--File_Upload.pdf
+[x] Bug_Bounty_Hunting_Tips_1641110966.pdf
+[x] mwacd-tg@gitbook_s.pdf
+[x] Tips and tricks for Burp Suite Pro.pdf
+[x] tg@gitbook_s.katana.pdf
+[x] tg@gitbook_s.waymore.pdf
+[x] wordlist-slash-tg@gitbook_s.pdf
+[x] tg@gitbook_s.arjun-2.pdf
+[x] tg@gitbook_s.hakrawler1.pdf
+[x] appleid-saml-xss_2.pdf
+[x] Bug-Bounty-Field-Manual-complete-ebook [msg 155].pdf
+[x] zseanos-methodologyـPersian.pdf
+[x] Bug Bounty from Scratch-AR GREEN_ARMOR.pdf
+[x] HTTP Host Header Attacks.pdf
+[x] XSS - Web for PenTesters.pdf
+[x] PassiveReconSubdomains.pdf
+[x] 5-real-world-xss-bypasses-i-discovered-in-2026.pdf
+[x] SSRF.pdf
+[x] ChatGPT for Cybersecurity #4 (1).pdf
+[x] SQL Injection.pdf
+[x] tg@gitbook_s.dmi-xss.pdf
+[x] Cross Site Request Forgery.pdf
+[x] CORS Misconfiguration [msg 450].pdf
+[x] Advance Burp Suite Training (Online).pdf
+[x] tg@gitbook_s.stored-xss.pdf
+[x] 4 ZN2018 WV - BugBounty automation.pdf
+[x] how-attackers-map-10-000-subdomains-automatically.pdf
+[x] 20_certificate_transparency_tricks_for_recon_master_advanced_asset.pdf
+[x] D1T1_Federico_Dotta_and_Piergiovanni_Cipolloni_Brida_When_Burp_Suite.pdf
+[x] GraphQL Security Testing.pdf
+[x] Bug_Bounty_for_Pentesters_–_Master_Burp_Suite_&_Web_Hacking_codelivly.pdf
+[x] tg@gitbook_s.dnsx.pdf
+[x] Zseanos-tg@gitbook_s .pdf
+[x] advxss.pdf
+[x] BurpSuite User Pocket Guide.pdf
+[x] customizing-claude-@gitbook_s.pdf
+[x] Ethical Hacking & Cyber Security Complete Mind Map.pdf
+[x] http_request_smuggling_from_basics_to_real_exploitation_in_burp.pdf
+[x] The XSS Handbook.pdf
+[x] tg@gitbook_s.recon.pdf
+[x] tg@gitbook_s.shodan.pdf
+[x] chatgpt-for-bugbounty-.pdf
+[x] Android_Userland_Fuzzing_&_Exploitation_Training_Material_Part1.pdf
+[x] AEM MISCONFIGURATION CHEATSHEET.pdf
+[x] DNS_hijacking_using_cloud_providers_–_no_verification_needed_Frans.pdf
+[x] us-22-Kettle-Browser-Powered-Desync-Attacks.pdf
+[x] Тестирование безопасности API.pdf
+[x] All Bug Bounty Platforms List.pdf
+[x] file-upload-xss-tg@gitbook_s.pdf
+[x] SaltSecurity-Report-State_of_API_Security.pdf
+[x] API Auth Testing Checklist.pdf
+[x] The-Hackers-Guide-to-LLMs.pdf
+[x] Top 100 Web Vulnerabilities.pdf
+[x] Scope Based Recon-@gitbook_s.pdf
+[x] tg@gitbook_s.shodan2.pdf
+[x] Android Application Penetration Checklist-@gitbook_s.pdf
+[x] Recon Skills and Tips.pptx.pdf
+[x] tg@gitbook_s.canary-method.pdf
+[x] Android Application Pentesting Checklist.pdf
+[x] aem_hacking_1704629040.pdf
+[x] The Bug Bounty Hunter - Sponsor Kit Q1 2024.pdf
+[x] tg@gitbook_s.katana-vs-waymore.pdf
+[x] gxss-and-kxss-tg@gitbook_s.pdf
+[x] beyond-the-scanner.tg@gitbook_s.pdf
+[x] hackerone2293343-@gitbook_s.pdf
+[x] Auth_Security_in_MCP_Servers.pdf
+[x] ccs_gadgets.pdf
+[x] ssrf-in-2026-tg@gitbook_s.pdf
+[x] us_15_Kettle_Server_Side_Template_Injection_RCE_For_The_Modern_Web.pdf
+[x] US24_Orange_Confusion_Attacks_Exploiting_Hidden_Semantic_Thursday.pdf
+[x] OSWE Notes.pdf
+[x] NodeJS_Sec_for_WebApp.pdf
+[x] Web Attack Cheat Sheet.pdf
+[x] Hunting on GraphQL.pdf
+[x] dirty-dancing-in-sign-in-@gitbook_s.pdf
+[x] Android_SAST_tools.pdf
+[x] HDHunter.pdf
+[x] Mobile Application Penetration Testing Cheat Sheet.pdf
+[x] us_17_Carettoni_Electronegativity_A_Study_Of_Electron_Security_wp.pdf
+[x] Agent_fuzz.pdf
+[x] Advanced SQL Injection Techniques by nav1n0x.pdf
+[x] Web LLM Attacks.pdf
+[x] Offensive Security AWAE WEB-300 OSWE.pdf (first 400 pages screened)
+[x] JWT Security.pdf (screened, nothing added)
+[x] CEHv13 - Module 17 - Hacking Mobile Platforms .pdf (text recognition)
+[x] API_Types_1729940617.pdf (text recognition)
+[x] Sandbox-to-Host_Escape_in_Claude.pdf (text recognition, nothing added)
+[x] http_terminator.pdf
+[x] Bypass- Firewall.pdf
+[x] Netcat for Pentester.pdf
+[x] LDAP Injection.pdf
+[x] Runtime_Analysis_Evasive_Android_Code.pdf
+[x] HTTP_Processing_Discrepancy_Attacks.pdf
+[x] OSINT_handbook.pdf
+[x] Ultimate_Web_Authentication_Handbook_Strengthen_Web_Sambit_Kumar.pdf
+[x] Methods for Stealing Passwords in Browser.pdf
+[x] Wishing_ Webhook Phishing In Teams.pdf
+[x] Command Injection Course.pdf
+[x] HTML Injection-5.pdf
+[x] OSINT.techniques.pdf
+[x] Penetration Testingfor Developers.pdf
+[x] Pro iOS Security and Forensics.pdf
+[x] Pentest-Cheat-Sheets.pdf
+[x] Offensive_security_web.pdf
+[x] OSINT_Handbook_June-2018_Final.pdf
+[x] How_to_Analyze_RTFTemplate_Injection_Attacks_1641864079.pdf
+[x] Bypassing_defenses_in_layers_1642568874.pdf
+[x] ANTIVIRUS_BYPASS_TECHNIQUES-2021.pdf
+[x] Secure Web Application Development A...pdf
+[x] Learn API Testing Norms, Practices, a....pdf
+[x] API Quick Reference.pdf
+[x] defending-apis.pdf
+[x] Android_Apps_Signing_Key_Protect.pdf
+[x] Sleeper_Memory_Poisoning_in_LLM_Agents.pdf
+[x] Robust_LLM_Jailbreaking.pdf
+[x] DarkLLM.pdf
+[x] Top_10_Web_Vulnerability_Scanners_Every_Ethical_Hacker_Must_Know.pdf
+[x] Remote_Agent_Takeover.pdf
+[x] i-was-treating-header-injection-as-low-impact.pdf
+[x] Privacy-Preserving_Potential_HTTP2.pdf
+[x] httpx-explained-with-practical-examples.pdf
+[x] HTTPX.pdf
+[x] Measuring_Exploiting_Implicit_Trust_in_LLM.pdf
+[x] WebKit_Exploit_Chain_Pwn2Own.pdf
+[x] VSGuard.pdf
+[x] gudifu.pdf
+[x] 100-continue.pdf
+[x] wwwww.pdf (TomNomNom wordlists)
+[x] Secure Coding@nettrain.pdf
+[x] common_security_issues_in_financially_orientated_web_applications.pdf
+[x] Attacking_Network_Protocols (Forshaw)
+[x] hexacon Tesla TPMS slides
+[x] Framing Frames (Wi-Fi)
+[x] Penetration Testing Guide & Checklist.pdf
+[x] Vulnerability Assessment & Penetration Testing Workflow Overview.pdf
+[x] file_26090B9F-4593-4A55-B968-E33F60C268C7.pdf
+[x] Bug Bounty Blueprint A Beginners Guide.pdf
+[x] Bug Bounty Tools.pdf
+[x] Bug Bounty Tools & Resources.pdf
+[x] Web Attacks Cheat Sheet .pdf
+[x] Web Hacking 101 by Peter Yaworski.pdf
+[x] TOP 100 Vulnerabilities Step-by-Step Guide Handbook.pdf
+[x] zseanos-methodology.pdf
+[x] zseano's methodology.pdf
+[x] Token_Theft_MS_EntraID.pdf
+[x] The Top Hacker Methodologies & Tools Notes.pdf
+[x] Bug_Bounty_Hunting_For_Web_Security (@HackingCraze).pdf
+[x] hacking_apis_breaking_web_application_programming_interfaces.pdf
+[x] APIs.Unlocked.pdf
+[x] OSWE RESOLUTE ATTACK.pdf
+[x] Handbook for CTFers.pdf
+[x] IDOR .pdf
+[x] Ethical_Hacking_and_Penetration.pdf
+[x] Bug Bounty Playbook v1.pdf
+[x] Laurentiu_Spilca_Spring_Security_in_Action_Manning_Publications.pdf
+[x] SEC542 - Book 3_1099725.pdf
+[x] Sourabh_Sharma_Modern_API_Development_with_Spring_and_Spring_Boot.pdf
+[x] 1764756327044.pdf
+[x] Ethical Hacker’s Penetration Testing Guide.pdf
+[x] Prabath_Siriwardena,_Nuwan_Dias_Microservices_Security_in_Action.pdf
+[x] Bug Bounty Playbook V2.pdf
+[x] Application Penetration Testing Learning Guide .pdf
+[x] Spring_Sec.pdf
+[x] Advancedverybest.pdf
+[x] soc L1.pdf
+[x] the_complete_developer_master_the_full_stack_with_typescript_react.pdf
+[x] Pentesting-Web-Checklist.pdf
+[x] VAPT Interview Questions and Answers.pdf
+[x] SANS_SEC542.pdf
+[x] Becoming The Hacker.pdf
+[x] Building Mobile Apps... by Gergely Orosz.pdf
+[x] API Security in Action.pdf
+[x] 1777467974184.pdf
+[x] Application Security Introduction - Overview.pdf
+[x] 50 SOC Incident Response Playbook.pdf
+[x] Packt.Spring.Security.4th.Edition.pdf
+[x] Mobile_Penetration_Testing_Guide_1704974592.pdf
+[x] CyberSecurityExploit_20719Agentic AI Offensive Cybersecurity.pdf
+[x] Start_Pentesting_Now_2023_A_Guide_to_Ethical_Hacking_Tools_and_Techniques.pdf
+[x] Learn Kali Linux 2019.pdf
+[x] Improving your Penetration Testing Skills.pdf
+[x] 2022_Vulnerability_Report_1649007983.pdf
+[x] Linux_Shell_Scripting_for_Hackers.pdf
+[x] A Big List of Infosec Resources.pdf
+[x] Alice and Bob Learn Application Security.pdf
+[x] introduction_to_kali_purple_harness_the_synergy_of_offensive_and.pdf
+[x] Attacking_and_Exploiting_Modern_Web_Applications_Simone_Onofri,.pdf
+[x] Clean.Code.Principles.and.Patterns.B0BT28PTDK.pdf
+[x] building-web-apis-with-aspnet-core.pdf
+[x] Race Condition Hunting Notes .pdf
+[x] File-transfer_protocols_prying.pdf
+[x] TranSPArent.pdf
+[x] Computer_&_Internet_Security_A_Hands_on_Approach,_2nd_Edition_by.pdf
+[x] CSA v1 practice.pdf
+[x] CLLMSP_Handbook.pdf
+[x] consuming-apis-in-laravel-dark.pdf
+[x] clean-code-principles-and-patterns-python-edition.pdf
+[x] XML Attacks-@gitbook_s.pdf
+[x] Api Application Pentesting.pdf
+[x] Top 50 Kali Linux Tools Guide.pdf
+[x] burp-exam.pdf
+[x] Enumerating Esoteric Attack Surfaces by Jann Moon.pdf
+[x] Greg_Magolan_Jay_Bell_Nest_js_A_Progressive_Node_js_Framework_2020.pdf
+[x] XML Attack Checklist for Web Pentesters.pdf
+[x] Advanced_Phishing_Threats_APT_.pdf
+[x] Packt.Web.API.Development.with.ASP.NET.Core.8.pdf
+[x] security_driven_software_development_learn_to_analyze_and_mitigate.pdf
+[x] Packt_Publishing_Kali_Linux_Web.pdf
+[x] Spring_Boot_in_Practice.pdf
+[x] Nardone_Massimo,_Scarioni_Carlo_Pro_Spring_Security,_3rd_Edition.pdf
+[x] Pro Spring Security_3Ed.pdf
+[x] OSCP Cheat Sheet [msg 26].pdf
+[x] 3. Introduction to Red Teaming AI.pdf
+[x] CAPIE_Chapter_3_2_OWASP_API_top_10_2019_A02_Broken_User_Authentication.pdf
+[x] Packt.Kali.Linux.Network.Scanning.Cookbook.1783982144.pdf
+[x] Network Security Assessment Know Your Network, 3rd Edition.pdf
+[x] Nmap NSE Script.pdf
+[x] Python_for_Security_and_Netw.pdf
+[x] Manning.Cloud.Native.Spring.in.Action.pdf
+[x] 29701202.pdf
+[x] Learn Penetration Testing [msg 595].pdf
+[x] Hacking De Aplicaciones.pdf (text recognition)
+[x] Pentest Handwriting Notes.pdf (text recognition)
+[x] 80+ Hacking Commands.pdf (text recognition)
+[x] pratical pentesting handbook.pdf (text recognition)
+[x] Bug Bounty Tips .pdf (text recognition)
+[x] Sec575_4_Dynamic_Mobile_Application_Analysis_and_Manipulation.pdf (text recognition)
+[x] Sec575.5 - Mobile Penetration Testing.pdf (text recognition)
+[x] Mobile Hacking Bug Bounty.pdf (text recognition)
+[x] Bug Bounty Training Program (Online).pdf
+[x] Web Hacking 101.pdf
+[x] Corporate_Cybersecurity_Identifying_Risks_and_the_Bug_Bounty_Program.pdf
+[x] PassLeader.CEHv12.312-50v12.Dumps.143.Q&As.pdf
+[x] WEB-300.pdf
+[x] burp update.pdf
+[x] eWPTXv2-Report.pdf
+
+NEXT TWO
+
+WAITING (-2), in reading order
+
+SKIPPED (19)
+[-] 50-android-hacks.pdf: not bug hunting
+[-] Bug Bounty Training Program (Online).pdf: not bug hunting
+[-] Campesato Oswald - Intermediate Python - 2023.pdf: not bug hunting
+[-] Campesato Oswald - Java Basics Using ChatGPT-GPT-4 - 2024.pdf: not bug hunting
+[-] Campesato Oswald - Python 3 and Feature Engineering - 2024.pdf: not bug hunting
+[-] Campesato Oswald - Python for Programmers - 2022.pdf: not bug hunting
+[-] Campesato_Oswald_Python_3_and_Machine_Learning_Using_ChatGPT,_GPT.pdf: not bug hunting
+[-] Corporate_Cybersecurity_Identifying_Risks_and_the_Bug_Bounty_Program.pdf: not bug hunting
+[-] Distributed Systems with Node.js [2021] Thomas Hunter Ii.pdf: not bug hunting
+[-] Erlang and OTP in Action.pdf: not bug hunting
+[-] ffuf.pdf.pdf: nearly the same as Ffuf.pdf
+[-] Fuzzing For Software Security .pdf: older edition
+[-] iOS_Apprentice_Eighth_Edition_Beginning_iOS_Development_with_Swift.pdf: not bug hunting
+[-] OWASP Web Security Testing Guide v4.1.pdf: older edition of WSTG 4.2, done
+[-] Reconstructing_Deleted_File_Activity.pdf: not bug hunting
+[-] Redline Stealer - HUNTER Emerging Threats.pdf: not bug hunting
+[-] Secure_PHP_Development_Building.pdf: not bug hunting
+[-] The_Design_of_Web_APIs,_Second_Edition_MEAP_Arnaud_Lauret.pdf: not bug hunting
+[-] Web Hacking 101.pdf: shorter early version of the 255-page one
+
+Other files in sources/telegram were left out by file name (Linux, SOC, malware, programming, networking and so on).
+Removed duplicates are listed in duplicates-removed.txt.
+
+LAST PASS (2026-12-28): 6,287 unique unscreened PDFs sorted by keyword count in their first 40 pages.
+86 matched and were screened; 8 image scans were read by text recognition (first 60 pages).
+The rest were NOT opened beyond that sort, including 313 image-only scans.
+Final check: 51 more new PDFs sorted, 7 matched and screened.

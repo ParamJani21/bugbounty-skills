@@ -1,0 +1,16 @@
+# Allow-list: everything is ignored unless named here.
+# Books, the Telegram session and the downloader (holds API keys) must never be committed.
+/*
+!/.gitignore
+!/README.md
+!/install.sh
+!/skills/
+!/book-skills/
+!/BOOKS.md
+!/checklist.txt
+!/extract_book.py
+!/check_duplicates.py
+*.pdf
+*.epub
+*.session*
+__pycache__/
