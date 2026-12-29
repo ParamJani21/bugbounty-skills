@@ -126,4 +126,4 @@ Payloads were not run against a live app, so verify them.
 
 ## Related skills
 
-`bugbounty-access-control`, `bugbounty-oauth-saml`, `bugbounty-account-takeover`, `bugbounty-rate-limits`, `bugbounty-business-logic`, `bugbounty-payments`, `bugbounty-race-conditions`, `bugbounty-web-cache`
+`bugbounty-access-control`, `bugbounty-oauth-saml`, `bugbounty-account-takeover`, `bugbounty-rate-limits`, `bugbounty-business-logic`, `bugbounty-payments`, `bugbounty-race-conditions`, `bugbounty-web-cache`, `bugbounty-session-lifecycle`, `bugbounty-cookie-tossing`

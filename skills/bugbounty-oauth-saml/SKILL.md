@@ -138,4 +138,4 @@ Payloads were not run against a live app, so verify them.
 
 ## Related skills
 
-`bugbounty-access-control`, `bugbounty-jwt-sessions`, `bugbounty-account-takeover`, `bugbounty-rate-limits`, `bugbounty-business-logic`, `bugbounty-payments`, `bugbounty-race-conditions`, `bugbounty-web-cache`
+`bugbounty-access-control`, `bugbounty-jwt-sessions`, `bugbounty-account-takeover`, `bugbounty-rate-limits`, `bugbounty-business-logic`, `bugbounty-payments`, `bugbounty-race-conditions`, `bugbounty-web-cache`, `bugbounty-oauth-code-leak`, `bugbounty-mobile-oauth`, `bugbounty-login-csrf`

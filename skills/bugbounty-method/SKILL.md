@@ -233,4 +233,4 @@ Payloads were not run against a live app, so verify them.
 
 ## Related skills
 
-`bugbounty-reporting`
+`bugbounty-reporting`, `bugbounty-test-controls`

@@ -150,4 +150,4 @@ Payloads were not run against a live app, so verify them.
 
 ## Related skills
 
-`bugbounty-xss`, `bugbounty-xss-bypass`, `bugbounty-csrf`, `bugbounty-clickjacking`, `bugbounty-cors`, `bugbounty-postmessage`, `bugbounty-prototype-pollution`, `bugbounty-cspt`
+`bugbounty-xss`, `bugbounty-xss-bypass`, `bugbounty-csrf`, `bugbounty-clickjacking`, `bugbounty-cors`, `bugbounty-postmessage`, `bugbounty-prototype-pollution`, `bugbounty-cspt`, `bugbounty-oauth-code-leak`

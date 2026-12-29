@@ -100,3 +100,8 @@ Later on 28 December 2026 the downloader brought 862 more PDFs. They were sorted
 Pass of 2026-12-28: 6,287 unique unscreened PDFs were sorted by a keyword count over their first 40 pages.
 86 matched and were screened, plus 8 image scans by text recognition. New material went into recon,
 content-discovery, xss, jwt-sessions and wireless. The other files were not opened beyond that sort.
+
+## Field notes, added December 2026
+
+From the author's own authorized testing, cited as `Field`, with no target names:
+`websocket`, `oauth-code-leak`, `mobile-oauth`, `login-csrf`, `session-lifecycle`, `crlf-redirects`, `cookie-tossing`, `nginx-misconfig`, `proxy-headers`, `http2-probes`, `verbose-errors`, `client-side-sweep`, `test-controls`, `poc-evidence`.

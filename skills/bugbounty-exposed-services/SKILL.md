@@ -137,4 +137,4 @@ Payloads were not run against a live app, so verify them.
 
 ## Related skills
 
-`bugbounty-recon`, `bugbounty-content-discovery`, `bugbounty-osint-leaks`
+`bugbounty-recon`, `bugbounty-content-discovery`, `bugbounty-osint-leaks`, `bugbounty-verbose-errors`

@@ -158,4 +158,4 @@ Payloads were not run against a live app, so verify them.
 
 ## Related skills
 
-`bugbounty-android-dynamic`, `bugbounty-iot-firmware`, `bugbounty-wireless`
+`bugbounty-android-dynamic`, `bugbounty-iot-firmware`, `bugbounty-wireless`, `bugbounty-mobile-oauth`

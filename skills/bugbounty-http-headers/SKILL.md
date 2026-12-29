@@ -120,4 +120,4 @@ Payloads were not run against a live app, so verify them.
 
 ## Related skills
 
-`bugbounty-sql-injection`, `bugbounty-ssrf`, `bugbounty-rce`, `bugbounty-ssti`, `bugbounty-path-traversal`, `bugbounty-file-upload`, `bugbounty-xxe`, `bugbounty-deserialization`, `bugbounty-request-smuggling`, `bugbounty-parser-waf`, `bugbounty-other-injection`
+`bugbounty-sql-injection`, `bugbounty-ssrf`, `bugbounty-rce`, `bugbounty-ssti`, `bugbounty-path-traversal`, `bugbounty-file-upload`, `bugbounty-xxe`, `bugbounty-deserialization`, `bugbounty-request-smuggling`, `bugbounty-parser-waf`, `bugbounty-other-injection`, `bugbounty-crlf-redirects`, `bugbounty-proxy-headers`

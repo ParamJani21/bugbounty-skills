@@ -204,4 +204,4 @@ Payloads were not run against a live app, so verify them.
 
 ## Related skills
 
-`bugbounty-method`
+`bugbounty-method`, `bugbounty-poc-evidence`

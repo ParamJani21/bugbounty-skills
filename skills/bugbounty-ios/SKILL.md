@@ -91,4 +91,4 @@ Page numbers are PDF pages. Lines marked `Note:` or `(general knowledge)` do not
 
 ## Related skills
 
-`bugbounty-ios-dynamic`, `bugbounty-api`, `bugbounty-android`
+`bugbounty-ios-dynamic`, `bugbounty-api`, `bugbounty-android`, `bugbounty-mobile-oauth`
